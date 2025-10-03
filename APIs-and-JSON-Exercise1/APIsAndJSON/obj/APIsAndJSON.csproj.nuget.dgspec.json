@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API Exercise1\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj": {}
+    "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API and JSON Exercises Continued\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API Exercise1\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj": {
+    "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API and JSON Exercises Continued\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API Exercise1\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj",
+        "projectUniqueName": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API and JSON Exercises Continued\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj",
         "projectName": "APIsAndJSON",
-        "projectPath": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API Exercise1\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj",
+        "projectPath": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API and JSON Exercises Continued\\APIs-and-JSON-Exercise1\\APIsAndJSON\\APIsAndJSON.csproj",
         "packagesPath": "C:\\Users\\Grant\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API Exercise1\\APIs-and-JSON-Exercise1\\APIsAndJSON\\obj\\",
+        "outputPath": "C:\\Users\\Grant\\OneDrive\\Desktop\\Repos\\Visual Studio (VS)\\TC Assignments for Submission\\API and JSON Exercises Continued\\APIs-and-JSON-Exercise1\\APIsAndJSON\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -40,7 +40,7 @@ namespace APIsAndJSON//you don't have to reinvent the wheel; others have created
             //if (!File.Exists(keyfile))
             //{
             //    Console.WriteLine($"Current working directory: {Directory.GetCurrentDirectory()}");
-            //    Console.WriteLine($"Looking for file at: {Path.GetFullPath("appsetings.json")}");
+            //    Console.WriteLine($"Looking for file at: {Path.GetFullPath("appsettings.json")}");
             //    Console.ReadLine();
             //}
 
@@ -75,7 +75,7 @@ namespace APIsAndJSON//you don't have to reinvent the wheel; others have created
                 //AddSpaces(2);//for some reason, this function remains undefined, despite researched using directives that the internet says implement it within their respective archives, of which at one or more are used here, in this program.
                 //AddSpaces(2);//presumably, this function is part of the System directive.
                 if (userAnswer.ToLower().Trim() == "no")
-                {        
+                {
                     break;
                 }
                 Console.WriteLine();
